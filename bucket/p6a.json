@@ -1,16 +1,16 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Command-line tool to manage and sync your event photos from Partoska",
   "homepage": "https://www.partoska.com/p6a",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/partoska/p6a-cmd/releases/download/v2.2.0/p6a_2.2.0_windows_amd64.exe#/p6a.exe",
-      "hash": "3ec5b13fa9f677e90eea5fe0cbf031c5a08478c25c8ae482ee6f5badc8fad47b"
+      "url": "https://github.com/partoska/p6a-cmd/releases/download/v2.3.0/p6a_2.3.0_windows_amd64.exe#/p6a.exe",
+      "hash": "1ca62a7d267066c25dcbde039e815b75deb0ea09d11fc95b703e08f85173627c"
     },
     "arm64": {
-      "url": "https://github.com/partoska/p6a-cmd/releases/download/v2.2.0/p6a_2.2.0_windows_arm64.exe#/p6a.exe",
-      "hash": "47e672de05aa3bf7150e82791cae4e2b21f0977c65bc0c17843c2f8fa5062ea1"
+      "url": "https://github.com/partoska/p6a-cmd/releases/download/v2.3.0/p6a_2.3.0_windows_arm64.exe#/p6a.exe",
+      "hash": "77ac64532ea43458c0bbe89ba8dce7d0b0ca1efc99319342e47c491cad999f6f"
     }
   },
   "bin": "p6a.exe",
