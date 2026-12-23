@@ -15,6 +15,7 @@ scoop bucket add partoska https://github.com/partoska/scoop-bucket
 | `p6a` | Command-line tool to manage and sync your event photos from Partoska |
 | `bikini` | Query and edit INI files from the command line |
 | `cisivi` | Query and edit CSV files from the command line |
+| `liteblob` | Simple, streaming object storage |
 
 ### p6a
 
@@ -34,6 +35,12 @@ scoop install partoska/bikini
 scoop install partoska/cisivi
 ```
 
+### liteblob
+
+```powershell
+scoop install partoska/liteblob
+```
+
 ## Links
 
 - [Partoska](https://www.partoska.com)
@@ -44,3 +51,5 @@ scoop install partoska/cisivi
 - [bikini issues](https://github.com/partoska/bikini/issues)
 - [cisivi source](https://github.com/partoska/cisivi)
 - [cisivi issues](https://github.com/partoska/cisivi/issues)
+- [liteblob source](https://github.com/partoska/liteblob)
+- [liteblob issues](https://github.com/partoska/liteblob/issues)
