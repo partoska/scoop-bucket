@@ -6,11 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/partoska/liteblob/releases/download/v2.0.0/liteblob_2.0.0_windows_amd64.exe#/liteblob.exe",
-      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      "hash": "c6b22201c873900fc034f4ec4a6b26901df536e957aeccdf422b65c27f6705ea"
     },
     "arm64": {
       "url": "https://github.com/partoska/liteblob/releases/download/v2.0.0/liteblob_2.0.0_windows_arm64.exe#/liteblob.exe",
-      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      "hash": "8506c250cf90c063e2cb5e36358da5529c8b9704ed47ab5bc8eb444eb43fbeec"
     }
   },
   "bin": "liteblob.exe",
