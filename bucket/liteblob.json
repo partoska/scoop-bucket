@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Simple, streaming object storage",
   "homepage": "https://lab.partoska.com/liteblob",
   "license": "AGPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/partoska/liteblob/releases/download/v2.0.0/liteblob_2.0.0_windows_amd64.exe#/liteblob.exe",
-      "hash": "c6b22201c873900fc034f4ec4a6b26901df536e957aeccdf422b65c27f6705ea"
+      "url": "https://github.com/partoska/liteblob/releases/download/v2.0.1/liteblob_2.0.1_windows_amd64.exe#/liteblob.exe",
+      "hash": "abecf56805f8d7aa0ae59b5d185a2bf8c322efde019ed1ef305c730b95ae027c"
     },
     "arm64": {
-      "url": "https://github.com/partoska/liteblob/releases/download/v2.0.0/liteblob_2.0.0_windows_arm64.exe#/liteblob.exe",
-      "hash": "8506c250cf90c063e2cb5e36358da5529c8b9704ed47ab5bc8eb444eb43fbeec"
+      "url": "https://github.com/partoska/liteblob/releases/download/v2.0.1/liteblob_2.0.1_windows_arm64.exe#/liteblob.exe",
+      "hash": "4a41474f3e98627c4fcc7889277f8d752d31783fdd6031530598063be96fbd9b"
     }
   },
   "bin": "liteblob.exe",
